@@ -192,6 +192,7 @@ export class App implements OnInit {
 
   onModelChange(v: any) {
     this.options = v;
+    console.log(v);
   }
 
   async decrypt() {
